@@ -1,0 +1,30 @@
+STARTUP TIME ANALYSIS
+iMac: High Sierra vs Monterey
+
+1. Objective
+Document the observed startup times under two macOS versions.
+
+2. High Sierra Results
+- Operating system: macOS High Sierra 10.13.6
+- Observed startup time: approximately 21 seconds
+- Measurement: restart to usable desktop
+- The Guest account was opened.
+
+3. Monterey Results
+- Operating system: macOS Monterey 12.7.6
+- Observed startup time: approximately 32 seconds
+- Measurement: restart to usable desktop
+
+4. Observations
+The recorded Monterey startup time was approximately 11 seconds longer than the High Sierra observation.
+
+5. Experimental Limitations
+- Startup conditions were not identical.
+- The measurements were approximate.
+- The High Sierra observation involved opening the Guest account.
+- No repeated trials or controlled boot-time benchmark was performed.
+
+6. Conclusion
+The observations document different startup times on the same iMac.
+
+Because the startup conditions were not fully standardized, these results cannot establish that one operating system consistently boots faster than the other.

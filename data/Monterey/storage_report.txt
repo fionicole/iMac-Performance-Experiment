@@ -1,0 +1,21 @@
+iMac Performance Experiment — Monterey 12.7.6
+Date: December 22, 2026
+
+Storage: Apple Fusion Drive (121 GB SSD + 2 TB HDD)
+
+WRITE TEST
+Data written: 1 GiB
+Command: dd if=/dev/zero of=storage_test_monterey.tmp bs=1024k count=1024
+Time: 1.541 seconds
+Reported speed: 696.67 MB/s
+
+READ TEST
+Data read: 1 GiB
+Time: 0.100 seconds
+Reported speed: 10.70 GB/s
+
+NOTES
+- The read result is affected by RAM caching.
+- The write result may be affected by filesystem caching and Fusion Drive behavior.
+- These are preliminary logical-volume measurements, not definitive physical drive benchmarks.
+- The temporary test file was removed after testing.

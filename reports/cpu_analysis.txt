@@ -1,0 +1,39 @@
+CPU PERFORMANCE ANALYSIS
+iMac: High Sierra vs Monterey
+
+1. Objective
+Compare CPU activity on the same iMac running macOS High Sierra 10.13.6 and macOS Monterey 12.7.6.
+
+2. Results
+
+High Sierra:
+- Sample 1: 29.62% CPU usage
+- Sample 2: 2.37% CPU usage
+
+Monterey:
+- Sample 1: 28.56% CPU usage
+- Sample 2: 6.00% CPU usage
+- Sample 3: 0.86% CPU usage
+- Sample 4: 2.19% CPU usage
+- Sample 5: 1.10% CPU usage
+
+3. Observations
+
+Both operating systems showed relatively high CPU activity in the first sample, followed by a substantial decrease in the second sample.
+
+Monterey's later samples remained between 0.86% and 2.19% CPU usage.
+
+This pattern may indicate that background processes were settling after startup.
+
+4. Experimental Limitations
+
+- High Sierra was measured using two samples approximately one second apart.
+- Monterey was measured using five samples approximately two seconds apart.
+- The sample counts and intervals were different.
+- Background processes and startup conditions may have influenced the measurements.
+
+5. Conclusion
+
+Both operating systems showed a decrease in CPU activity after the initial measurement.
+
+The available measurements are insufficient to establish that either operating system has better overall CPU performance.

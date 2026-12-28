@@ -1,0 +1,39 @@
+STORAGE PERFORMANCE ANALYSIS
+iMac: High Sierra vs Monterey
+
+1. Objective
+Document the storage read and write measurements collected on the same iMac under two macOS versions.
+
+2. Storage Hardware
+- Fusion Drive
+- Apple SSD: approximately 121 GB
+- Seagate HDD: approximately 2 TB
+
+3. High Sierra Results
+- Write test: 1 GB in 5.654 seconds
+- Read test: 1 GB in 0.101 seconds
+
+4. Monterey Results
+- Write test: 1 GiB in 1.541240 seconds
+- Reported write speed: approximately 696.67 MB/s
+- Read test: 1 GiB in 0.100359 seconds
+- Reported read speed: approximately 10.70 GB/s
+
+5. Observations
+The recorded Monterey write test completed in less time than the High Sierra write test.
+
+The read times were very similar.
+
+The unusually high reported read speeds indicate that memory caching may have influenced the results. These values should not be interpreted as sustained physical disk speeds.
+
+6. Experimental Limitations
+- The test sizes were recorded using different units: GB and GiB.
+- Test conditions were not fully standardized.
+- Read performance was influenced by RAM caching.
+- Fusion Drive behavior and data placement may affect results.
+- These measurements represent individual tests, not repeated benchmark averages.
+
+7. Conclusion
+The recorded tests show differences in write times and similar read times.
+
+However, the differences in test conditions and possible caching effects prevent a definitive conclusion about the relative storage performance of High Sierra and Monterey.

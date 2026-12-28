@@ -1,0 +1,38 @@
+# iMac Performance Experiment — Baseline
+
+## 1. System Information
+- Model: iMac Retina 5K, 27-inch, Late 2015
+- Processor: Intel Core i5, 3.3 GHz
+- RAM: 16 GB DDR3, 1867 MHz
+- Graphics: AMD Radeon R9 M395, 2 GB
+- Storage: Apple Fusion Drive, approximately 2.1 TB
+- Operating System: macOS High Sierra 10.13.6
+- Build: 17G7024
+
+## 2. CPU
+Two samples, one second apart:
+- Sample 1: 11.11% user, 18.51% system, 70.37% idle
+- Sample 2: 0.95% user, 1.42% system, 97.62% idle
+
+## 3. Memory
+- Physical memory: 16 GB
+- Memory pressure: Green
+- Memory used: 3.14 GB
+- Cached files: 1.79 GB
+- Compressed memory: approximately 304.6 MB
+- Activity Monitor reported swap used: 12.0 GB
+
+Note: Memory and swap figures are observations from the original system session.
+
+## 4. Storage
+- Write test: 1 GB in 5.654 seconds
+- Read test: 1 GB in 0.101 seconds
+
+Note: The read result was affected by RAM caching. The write result may also be affected by caching and is not a definitive sustained disk-speed measurement.
+
+## 5. Startup
+- Approximate restart-to-usable-desktop time: 21 seconds
+- Measurement was taken when opening the Guest account, not during a controlled cold boot.
+
+## 6. Conclusion
+This document records the initial system condition before upgrading macOS. The same or comparable measurements can be collected after the upgrade to evaluate changes in system performance.

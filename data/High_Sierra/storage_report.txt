@@ -1,0 +1,85 @@
+SATA/SATA Express:
+
+    Intel 10 Series Chipset:
+
+      Vendor: Intel
+      Product: 10 Series Chipset
+      Link Speed: 6 Gigabit
+      Negotiated Link Speed: 6 Gigabit
+      Physical Interconnect: SATA
+      Description: AHCI Version 1.31 Supported
+
+        APPLE HDD ST2000DM001:
+
+          Capacity: 2 TB (2,000,398,934,016 bytes)
+          Model: APPLE HDD ST2000DM001                   
+          Revision: AQ03    
+          Native Command Queuing: Yes
+          Queue Depth: 32
+          Removable Media: No
+          Detachable Drive: No
+          BSD Name: disk1
+          Rotational Rate: 7200
+          Medium Type: Rotational
+          Partition Map Type: GPT (GUID Partition Table)
+          S.M.A.R.T. status: Verified
+          Volumes:
+            EFI:
+              Capacity: 209.7 MB (209,715,200 bytes)
+              File System: MS-DOS FAT32
+              BSD Name: disk1s1
+              Content: EFI
+              Volume UUID: 0E239BC6-F960-3107-89CF-1C97F78BB46B
+            disk1s2:
+              Capacity: 2 TB (1,999,539,175,424 bytes)
+              BSD Name: disk1s2
+              Content: Apple_CoreStorage
+            Recovery HD:
+              Capacity: 650 MB (650,002,432 bytes)
+              File System: Journaled HFS+
+              BSD Name: disk1s3
+              Content: Apple_Boot
+              Volume UUID: C4975E4C-45F1-33AC-99A4-926411BEF27E
+
+    Apple SSD Controller:
+
+      Vendor: Apple
+      Product: SSD Controller
+      Physical Interconnect: PCI
+      Link Width: x4
+      Link Speed: 8.0 GT/s
+      Description: AHCI Version 1.30 Supported
+
+        APPLE SSD SM0128G:
+
+          Capacity: 121.33 GB (121,332,826,112 bytes)
+          Model: APPLE SSD SM0128G                       
+          Revision: BXW5TA0Q
+          Native Command Queuing: Yes
+          Queue Depth: 32
+          Removable Media: No
+          Detachable Drive: No
+          BSD Name: disk0
+          Medium Type: Solid State
+          TRIM Support: Yes
+          Bay Name: SSD
+          Partition Map Type: GPT (GUID Partition Table)
+          S.M.A.R.T. status: Verified
+          Volumes:
+            EFI:
+              Capacity: 209.7 MB (209,715,200 bytes)
+              File System: MS-DOS FAT32
+              BSD Name: disk0s1
+              Content: EFI
+              Volume UUID: 0E239BC6-F960-3107-89CF-1C97F78BB46B
+            disk0s2:
+              Capacity: 120.99 GB (120,988,852,224 bytes)
+              BSD Name: disk0s2
+              Content: Apple_CoreStorage
+            Boot OS X:
+              Capacity: 134.2 MB (134,217,728 bytes)
+              BSD Name: disk0s3
+              Content: Apple_Boot
+              Volume UUID: 64E97F2F-FE9C-3DF6-ABF4-27C9EC86D817
+
+write test: 1 GB in 5.654 seconds echo read test: 1 GB in 0.101 seconds (Ram cache affected result)

@@ -1,0 +1,49 @@
+MEMORY PERFORMANCE ANALYSIS
+iMac: High Sierra vs Monterey
+
+1. Objective
+Document and compare memory-related measurements collected on the same iMac running macOS High Sierra 10.13.6 and macOS Monterey 12.7.6.
+
+2. Hardware
+Physical RAM: 16 GB
+
+3. High Sierra Results
+- Memory used: 3.14 GB
+- Cached files: 1.79 GB
+- Compressed memory: approximately 304.6 MB
+- Memory pressure: Green
+- Swap used: 12.0 GB
+
+Source: Activity Monitor.
+
+4. Monterey Results
+- Memory used: approximately 11 GB
+- Unused memory: approximately 5.2 GB
+- Wired memory: approximately 1.68 GB
+- Swap allocation: 0 MB
+- Swap-ins: 0
+- Swap-outs: 0
+- Pageouts: 0
+- Memory compression counters: 0
+
+Source: top, sysctl and vm_stat.
+
+5. Observations
+Both operating systems were running on hardware with 16 GB of physical RAM.
+
+High Sierra reported green memory pressure, despite reporting 12.0 GB of swap used.
+
+Monterey reported no swap allocation, swap-ins or swap-outs in the collected measurements.
+
+6. Experimental Limitations
+- High Sierra memory measurements came primarily from Activity Monitor.
+- Monterey measurements came from top, sysctl and vm_stat.
+- The tools report memory categories differently.
+- Memory usage values are approximate and are not directly comparable.
+- The two swap measurements were collected using different methods.
+- The measurements represent individual system snapshots, not long-term averages.
+
+7. Conclusion
+The collected data documents differences in the memory measurements reported by the two operating systems.
+
+However, the different measurement tools and categories prevent a definitive conclusion about which operating system manages memory more efficiently.

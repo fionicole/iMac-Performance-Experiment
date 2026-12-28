@@ -1,0 +1,106 @@
+iMAC PERFORMANCE ANALYSIS
+High Sierra vs Monterey
+
+1. PROJECT OVERVIEW
+
+This project investigates the performance of a 2015 iMac before and after upgrading its operating system from macOS High Sierra 10.13.6 to macOS Monterey 12.7.6.
+
+The goal is to document and analyze CPU activity, memory usage, storage performance, and startup time using Python, Pandas, and Matplotlib.
+
+2. HARDWARE CONFIGURATION
+
+- Model: iMac Retina 5K, 27-inch, Late 2015
+- Processor: Intel Core i5, 3.3 GHz, quad-core
+- Physical memory: 16 GB DDR3
+- Graphics: AMD Radeon R9 M395, 2 GB
+- Storage: Fusion Drive, approximately 2.1 TB
+
+3. EXPERIMENTAL RESULTS
+
+CPU PERFORMANCE
+
+Both operating systems showed relatively high CPU activity in the first recorded sample, followed by lower activity in subsequent samples.
+
+High Sierra:
+- 2 CPU samples
+- CPU usage: 29.62% and 2.37%
+
+Monterey:
+- 5 CPU samples
+- CPU usage: 28.56%, 6.00%, 0.86%, 2.19%, and 1.10%
+
+The measurements suggest that CPU activity decreased after the initial sample in both operating systems.
+
+MEMORY PERFORMANCE
+
+Both systems had 16 GB of physical RAM.
+
+High Sierra:
+- Memory used: 3.14 GB
+- Swap used: 12.0 GB
+- Memory pressure: Green
+
+Monterey:
+- Memory used: approximately 11 GB
+- Swap allocation: 0 MB
+- Swap-ins and swap-outs: 0
+
+The measurement tools reported different memory categories, so the values are not directly comparable.
+
+STORAGE PERFORMANCE
+
+High Sierra:
+- Write test: 1 GB in 5.654 seconds
+- Read test: 1 GB in 0.101 seconds
+
+Monterey:
+- Write test: 1 GiB in 1.541240 seconds
+- Read test: 1 GiB in 0.100359 seconds
+
+The read results were influenced by memory caching. Differences in test conditions prevent a definitive comparison of physical disk performance.
+
+STARTUP TIME
+
+High Sierra:
+- Approximately 21 seconds
+
+Monterey:
+- Approximately 32 seconds
+
+These were approximate observations, not controlled repeated benchmarks.
+
+4. EXPERIMENTAL LIMITATIONS
+
+Several factors affect the reliability of direct comparisons:
+
+- CPU sample counts and intervals differed.
+- Memory measurements used different system tools.
+- Storage test sizes and conditions were not identical.
+- Read measurements were influenced by caching.
+- Startup conditions were not standardized.
+- Most measurements were collected as individual observations rather than repeated trials.
+
+5. OVERALL CONCLUSION
+
+This project demonstrates how system performance measurements can be collected, organized, analyzed, and visualized using Python.
+
+The collected data documents differences in CPU activity, memory reporting, storage test results, and observed startup times between High Sierra and Monterey.
+
+However, the experiment was not fully controlled. Therefore, the results do not establish that either operating system has better overall performance.
+
+6. TOOLS AND TECHNOLOGIES
+
+- Python
+- Pandas
+- Matplotlib
+- macOS Terminal
+- PyCharm
+- CSV data files
+
+7. FUTURE IMPROVEMENTS
+
+- Repeat each benchmark under controlled conditions.
+- Standardize measurement intervals and test sizes.
+- Collect multiple trials and calculate averages.
+- Monitor background processes during testing.
+- Automate data collection and report generation.

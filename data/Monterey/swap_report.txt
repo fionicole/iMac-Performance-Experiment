@@ -1,0 +1,18 @@
+iMac Performance Experiment — Monterey Swap Report
+Date: December 22, 2026
+
+Command: sysctl vm.swapusage
+
+Output:
+total = 0.00M
+used = 0.00M
+free = 0.00M
+(encrypted)
+
+Interpretation:
+No swap space is currently reported as allocated.
+Earlier top and vm_stat snapshots also showed zero swap activity.
+
+Note:
+This is a snapshot of current swap allocation, not a measurement
+of all memory activity since startup.

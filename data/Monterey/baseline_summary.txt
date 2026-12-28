@@ -1,0 +1,47 @@
+iMac Performance Experiment — Monterey Baseline
+
+Date: December 22, 2026
+Computer: iMac Retina 5K, 27-inch, Late 2015
+Operating System: macOS Monterey 12.7.6 (21H1320)
+
+HARDWARE
+CPU: Intel Core i5, 3.3 GHz, 4 cores
+RAM: 16 GB DDR3, 1867 MHz
+Graphics: AMD Radeon R9 M395, 2 GB
+Storage: Apple Fusion Drive, approximately 2.1 TB
+  - 121 GB Apple SSD
+  - 2 TB Seagate HDD
+
+CPU
+Five samples collected, two seconds apart.
+Sample 1: 7.14% user, 21.42% system, 71.42% idle
+Sample 2: 2.90% user, 3.10% system, 94.88% idle
+Sample 3: 0.37% user, 0.49% system, 99.13% idle
+Sample 4: 0.85% user, 1.34% system, 97.79% idle
+Sample 5: 0.49% user, 0.61% system, 98.89% idle
+
+MEMORY
+Physical RAM: 16 GB
+top reported: approximately 11 GB used, 5.2 GB unused
+Wired memory: approximately 1.68 GB
+Swap allocation: 0 MB
+Swap-ins: 0
+Swap-outs: 0
+vm_stat pageouts: 0
+Memory compression counters: 0
+
+STORAGE
+1 GiB write: 1.541 seconds
+Reported write speed: 696.67 MB/s
+1 GiB read: 0.100 seconds
+Reported read speed: 10.70 GB/s
+
+Storage test limitations:
+Read result is affected by RAM caching.
+Write result may be affected by filesystem caching and Fusion Drive behavior.
+These results are preliminary, not definitive physical drive benchmarks.
+
+STARTUP
+Approximate restart-to-usable-desktop time: 32 seconds.
+Measurement: User-reported observation, December 22, 2026.
+Note: Startup conditions may differ from the original High Sierra measurement.
