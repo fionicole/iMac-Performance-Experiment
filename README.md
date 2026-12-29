@@ -84,7 +84,6 @@ Recorded CPU usage:
 | 5 | — | 1.10% |
 
 Both operating systems showed relatively high CPU activity in the first sample, followed by lower activity in subsequent samples.
-
 ![CPU Comparison](graphs/cpu_comparison.png)
 
 ### 2. Memory Performance
